@@ -2,216 +2,83 @@
   <img src="app/build/icon.png" alt="openVaim logo" width="128">
 </p>
 
-<h1 align="center">openVaim</h1>
+<h1 align="center">openVaim for Linux</h1>
 
 <p align="center">
   Warm up on the maps you actually queue. Bots that peek, flash and trade you. Free.<br>
-  Inspired by <a href="https://aimpro.world">AimPro</a>.
-</p>
-
-<details open>
-<summary><b>Read this in other languages</b></summary>
-<p align="center">
-  <b>English</b> | <a href="docs/readme/README.zh-CN.md">简体中文</a> | <a href="docs/readme/README.ja.md">日本語</a> | <a href="docs/readme/README.ko.md">한국어</a> | <a href="docs/readme/README.tr.md">Türkçe</a> | <a href="docs/readme/README.es.md">Español</a> | <a href="docs/readme/README.pt-BR.md">Português</a>
-</p>
-</details>
-
-<p align="center">
-  <a href="https://discord.gg/W2RWG392Rm"><img src="https://img.shields.io/badge/Discord-chat%20with%20us-5865F2?logo=discord&logoColor=white" alt="Discord" height="28"></a>
-  <a href="https://ko-fi.com/openvaim"><img src="https://img.shields.io/badge/Ko--fi-support%20us-FF5E5B?logo=ko-fi&logoColor=white" alt="Ko-fi" height="28"></a>
+  Linux support is experimental and under active development.
 </p>
 
 <p align="center">
-  <a href="https://github.com/unkwsr/open-aim/releases/latest"><img src="https://img.shields.io/github/v/release/unkwsr/open-aim?label=version&color=e8333a" alt="Latest version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-44cc11" alt="MIT license"></a>
-  <a href="https://github.com/unkwsr/open-aim/releases"><img src="https://img.shields.io/github/downloads/unkwsr/open-aim/total?label=downloads&color=44cc11" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4" alt="Windows 10 and 11">
+  <a href="https://discord.gg/W2RWG392Rm">Discord</a> ·
+  <a href="https://ko-fi.com/openvaim">Support development</a> ·
+  <a href="https://github.com/whitehai11/open-aim/tree/main">Main branch</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/unkwsr/open-aim/releases/latest/download/openVaim-Setup.exe"><b>Download for Windows</b></a>
-  &nbsp;•&nbsp;
-  <a href="#creator">Make a scenario</a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/unkwsr/open-aim/releases/latest">What's new</a>
-  &nbsp;•&nbsp;
-  <a href="#run-from-source">Run from source</a>
-</p>
+## Install
 
-<p align="center">Join us on</p>
+The installer detects your desktop environment, downloads the latest Linux AppImage, and adds openVaim to your applications menu. It installs in your home directory and does not need administrator access.
 
-<p align="center">
-  <a href="https://discord.gg/W2RWG392Rm"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://ko-fi.com/openvaim"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
-  <a href="https://github.com/unkwsr/open-aim"><img src="https://img.shields.io/github/stars/unkwsr/open-aim?style=for-the-badge&logo=github&label=GitHub&color=24292f" alt="GitHub stars"></a>
-</p>
+```bash
+curl -fsSL https://raw.githubusercontent.com/whitehai11/open-aim/linux/scripts/install-linux.sh | bash
+```
 
-<p align="center">
-  <img src="docs/images/v1.5/hero-pearl.webp" alt="openVaim round on Pearl" width="100%">
-</p>
+The installer needs `curl`, `python3`, and `sha256sum`. It verifies the release asset's SHA-256 digest before installing it. KDE Plasma's menu cache is refreshed when the corresponding command is available.
 
-## Contents
+Linux packages are attached to published releases by the Linux release workflow. Until a release includes an AppImage, the installer will explain that no Linux package is available yet.
 
-- [Download](#download)
-- [What's new in 1.5](#whats-new-in-15)
-- [Scenarios](#scenarios)
-- [Lobby and playlists](#lobby-and-playlists)
-- [Creator](#creator)
-- [Community Workshop](#community-workshop)
-- [Agents and skins](#agents-and-skins)
-- [Settings](#settings)
-- [Run from source](#run-from-source)
-- [About](#about)
+## Updates
 
-## Download
+The in-app updater checks GitHub releases while open. AppImage installations replace the current AppImage after download verification. Debian package installations use the desktop authentication prompt to install the verified package.
 
-Grab **[openVaim-Setup.exe](https://github.com/unkwsr/open-aim/releases/latest/download/openVaim-Setup.exe)**, install, import your VALORANT settings and you're in.
-Same sens, same crosshair, same binds.
+## Features
 
-Windows 10/11, any GPU with WebGL 2. Updates only pull what changed, your stuff stays.
-
-## What's new in 1.5
-
-- New lobby, pick a map and see where bots spawn before you load in
-- Playlists, queue your warmup once and share it with a code
-- Fracture
-- Aim Rush, Air Tracking, Bot Tracking
-- Iso ult duel and Counter Raze Ult (kill her before she lands)
-- Mystbloom Phantom, Prime Kunai, Phaseguard Splitter
-
-Full patch notes: [releases](https://github.com/unkwsr/open-aim/releases).
-
-## Scenarios
-
-87 scenarios on 12 maps: Abyss, Ascent, Bind, Corrode, Fracture, Haven, Icebox, Lotus,
-Pearl, Split, Summit, Sunset.
-
-- **Pre-aim:** clear A Main like it's a real round, every common angle
-- **Holds and retakes:** sit on site while they push, or retake it 1vX
-- **Anti-flash:** turn the flash, then hit the swing
-- **Tracking:** stick to ADAD spammers and bhoppers
-- **Aim Rush:** they come from everywhere, just keep clicking
-- **Target Workshop:** gridshot and the usual aim trainer stuff
-
-Set the bots anywhere from **Iron to Radiant**. On high ranks they kill you and the round's over.
+- 87 scenarios across 12 maps, with bots from Iron to Radiant
+- Pre-aim, holds, retakes, anti-flash, tracking and Aim Rush drills
+- Playlists to queue a full warmup
+- Creator for custom drills, bot routes and movement recordings
+- Community Workshop for publishing and downloading drills
+- Sensitivity conversion, crosshair tools, frame limiter and round statistics
+- Interface languages: English, 한국어, 日本語 and 中文
 
 <p align="center">
-  <img src="docs/images/v1.5/lobby-icebox.png" width="100%">
-</p>
-
-## Lobby and playlists
-
-Pick a map, pick a scenario, go. Change round length, turn on headshots only, pick your gun.
-
-Put scenarios in a **playlist** and run your whole warmup in one go. Send it to your friends
-with a `PL-` code.
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/v1.5/map-picker.webp"></td>
-    <td width="50%"><img src="docs/images/v1.5/playlists.png"></td>
-  </tr>
-</table>
-
-## Creator
-
-Make your own scenarios on real maps or in a blank arena.
-
-- Put bots on any box, crate or ledge and draw where they walk
-- Holders, strafers, wide swingers, rushers, Hunters that pick a new peek every time
-- **Copycat:** record your own movement and fight a bot that plays like you
-- Bots can flash, trade, jiggle, crouch, tank up to 1000 HP
-- Play as Reyna, Iso or Raze
-- Build your own cover, ramps and boxes
-
-<p align="center">
-  <img src="docs/images/v1.5/creator-fracture.webp" width="100%">
-</p>
-
-<p align="center">
-  <img src="docs/images/v1.5/creator-new.webp" width="100%">
+  <img src="docs/images/v1.5/lobby-icebox.png" width="100%" alt="openVaim lobby">
 </p>
 
 ## Community Workshop
 
-Play what other people made, post your own.
+The Workshop needs an internet connection. Sign in with Discord to publish, like and rate drills. Downloaded drills can be played offline.
 
-- Log in with Discord to upload, like and get on the leaderboard
-- Every scenario has a code and its own leaderboard
-- Scenario of the Week and coach picks
-- Download scenarios and play them offline
+## Mouse acceleration detection
 
-<p align="center">
-  <img src="docs/images/v1.5/workshop.webp" width="100%">
-</p>
+Linux acceleration is detected from readable GNOME or KDE settings, and from libinput properties on X11. If the desktop does not expose a reliable setting, the app keeps the calibration warning visible instead of guessing.
 
-## Agents and skins
+## Build and run from source
 
-Hit **N** mid-round to switch to Jett, Neon or Chamber. Dash, updraft, Blade Storm, Headhunter, Tour de Force, all there.
-
-Skins in **Collection**: Champions, Kuronami, Primordium, RGX, Oni, Mystbloom and more,
-with their own sounds, finishers and knife inspects.
-
-<p align="center">
-  <img src="docs/images/v1.5/agents.webp" width="100%">
-</p>
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/v1.5/skin-vandal.webp"></td>
-    <td width="50%"><img src="docs/images/v1.5/skin-melee.webp"></td>
-  </tr>
-</table>
-
-## Settings
-
-- **Import from VALORANT:** sens, ADS/scope multipliers, crosshair, binds
-- **Coming from another game?** Sens converter for CS2, Apex, OW2, CoD, Destiny 2
-- **FPS:** match your monitor, uncapped or your own cap
-- **Languages:** English, 한국어, 日本語, 中文
-- **After the round:** hit rate, a per-shot error graph and a replay of the whole round
-- Everything's saved on your PC. Internet only needed for the Workshop.
-
-## Run from source
-
-Need [Node.js](https://nodejs.org) 20+ and the game files in `base/` and `app/site/`
-(see [docs/game-files.md](docs/game-files.md)).
+Use a 64-bit Linux desktop, Node.js 20 or newer, and the required game files in `base/` and `app/site/` (see [docs/game-files.md](docs/game-files.md)). A WebGL 2 capable graphics device is required.
 
 ```bash
-git clone https://github.com/unkwsr/open-aim.git
-cd open-aim/app
-npm install
-npm start
+git clone --branch linux https://github.com/whitehai11/open-aim.git
+cd open-aim
+bash scripts/build-linux.sh
 ```
 
-`npm run build` makes the installer. More in [docs/architecture.md](docs/architecture.md)
-and [docs/scenario-format.md](docs/scenario-format.md).
-
-Port 8000 taken? Start it with `--port=8001`.
-
-### Linux (experimental)
-
-Install the latest Linux release and add openVaim to your applications menu with:
+To run the development app without packaging it:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/unkwsr/open-aim/linux/scripts/install-linux.sh | bash
+bash scripts/run-linux.sh
 ```
 
-The installer detects your desktop environment, installs a user-local AppImage and menu icon, then refreshes the menu cache when the desktop provides a command for it. It does not need root access. AppImage and Debian packages are built for published releases; in-app updates install the matching package. To build from source instead, run `bash scripts/build-linux.sh` on Linux with Node.js 20+ and the game files above.
+The builder creates AppImage and Debian packages in `app/dist/`. More on the local server and app structure: [docs/architecture.md](docs/architecture.md).
+
+## Data and troubleshooting
+
+Settings, Workshop sign-in and training history are stored in the Linux user profile. Backups are kept separately in your user data directory.
+
+If the app cannot start, confirm that the required game files exist and that your graphics drivers support WebGL 2. For a Workshop issue, check your connection and use **Refresh** in the Workshop.
 
 ## About
 
-openVaim is a free, non-profit project made for the VALORANT community. Its only goal is to make
-VALORANT more fun for players who struggle with their aim, so they can get better at their own pace.
+openVaim is a free, non-profit community project inspired by AimPro. It is not affiliated with, endorsed or sponsored by Riot Games. VALORANT and all related names, maps and art belong to Riot Games.
 
-If you want to help, you can support openVaim on <a href="https://ko-fi.com/openvaim">Ko-fi</a>. Donations go to the Workshop server and development.
-
-openVaim is not affiliated with, endorsed or sponsored by Riot Games. VALORANT and all related names,
-maps and art belong to Riot Games.
-
----
-
-<sub>
 MIT licensed. Built with <a href="https://www.electronjs.org">Electron</a> and <a href="https://threejs.org">three.js</a>.
-Fan project, not affiliated with or endorsed by Riot Games. VALORANT and its maps belong to Riot Games.
-</sub>
