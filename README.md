@@ -53,6 +53,7 @@
 ## Contents
 
 - [Download](#download)
+  - [Linux](#linux)
 - [What's new in 1.5](#whats-new-in-15)
 - [Scenarios](#scenarios)
 - [Lobby and playlists](#lobby-and-playlists)
@@ -69,6 +70,10 @@ Grab **[openVaim-Setup.exe](https://github.com/unkwsr/open-aim/releases/latest/d
 Same sens, same crosshair, same binds.
 
 Windows 10/11, any GPU with WebGL 2. Updates only pull what changed, your stuff stays.
+
+### Linux
+
+Linux support is available on the [`linux` branch](https://github.com/whitehai11/open-aim/tree/linux). It has Linux installation instructions, desktop integration, update details, and current platform notes. Linux support is experimental.
 
 ## What's new in 1.5
 
